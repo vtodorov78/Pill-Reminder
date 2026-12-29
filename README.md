@@ -1,12 +1,12 @@
 # Pill Reminder
 
-### Medications and supplements organizer and reminder app for iOS. 
+### An iOS app for organizing medications and supplements and setting reminders. 
 
 ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
 
-Manage and organize your medications and supplements, get notified when its time to take it and mark it as taken.
+Keep track of your medications and supplements, receive notifications when it's time to take them, and mark them as taken.
 
-The app is written in Swift and it is using Firebase Authentication for the authentication and Cloud Firestore for data storage.
+The app is written in Swift and uses Firebase Authentication for user authentication and Cloud Firestore for data storage.
 
 ### Create a reminder
 <img src="https://user-images.githubusercontent.com/56741014/190161384-ebed79e5-ef20-4062-9f6f-8c9176e347d4.png" width=25% height=25%> <img src="https://user-images.githubusercontent.com/56741014/190162107-009e8946-0fae-4de2-8665-28568b2cdd24.png" width=25% height=25%> <img src="https://user-images.githubusercontent.com/56741014/190162373-6b865d69-2258-4c06-a139-267c64baf06d.png" width=25% height=25%>
